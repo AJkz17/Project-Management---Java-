@@ -1,0 +1,110 @@
+Firdaus
+1
+fish222
+1234
+true
+Lecturer
+1234
+School of Computer Science
+Project Manager
+
+Harry Tom
+2
+harry20024
+harrypass
+true
+Lecturer
+5678
+School of Engineering
+Project Manager
+
+Sarah Johnson
+3
+sarah123
+sarahpass
+true
+Lecturer
+9876
+School of Information Technology
+Supervisor
+
+Michael Brown
+4
+michael456
+mikebrown
+true
+Lecturer
+1357
+School of Information Technology
+Supervisor
+
+Emily Davis
+5
+emily789
+emilydavis
+true
+Lecturer
+3555
+School of General Studies
+None
+
+Kareen Sia
+6
+kareen
+Karen Sia
+true
+Lecturer
+2468a
+School of General Studies
+Project Manager
+
+Dwayne Carter
+7
+dwaynecarter
+lilwayne
+true
+Lecturer
+2468b
+School of Computer Science
+Second Marker
+
+John Doe
+8
+johndoe
+johndoe123
+true
+Lecturer
+13579
+School of Information Technology
+Second Marker
+
+Jane Smith
+9
+janesmith
+smithjane
+true
+Lecturer
+24680
+School of Engineering
+None
+
+Alicia Keys
+10
+aliciakeys
+alicia123
+true
+Lecturer
+97531
+School of General Studies
+Supervisor
+
+Tom Cruise
+11
+tomcruise
+cruisetom
+true
+Lecturer
+46802
+None
+Second Marker
+

@@ -1,0 +1,136 @@
+1
+PPMM2204SE
+5
+10
+FYP
+9
+11
+NA
+2024/05/06 21:16:46
+Nothing has been submitted
+Not graded
+Not graded
+Not graded
+NA
+2024/05/06
+NA
+
+2
+UCDF2204SE
+1
+4
+Internship
+9
+8
+C:\Users\User\OneDrive\Documents\NetBeansProjects\JavaAssignment\src\projectFile\08 VD02 Lecture 8 - IPv4 Addressing.pptx
+2024/05/07 20:19:11
+Nothing has been submitted
+Not graded
+Not graded
+Not graded
+NA
+NA
+2024-05-23
+
+3
+UCDF2204SE
+2
+4
+FYP
+5
+7
+NA
+2024/05/07 20:19:21
+Nothing has been submitted
+Not graded
+Not graded
+Not graded
+NA
+NA
+2024-05-23
+
+4
+UCDF2204SE
+3
+4
+RMCP
+5
+8
+C:\Users\User\OneDrive\Documents\NetBeansProjects\JavaAssignment\src\projectFile\Analysis - Programming.R
+2024/05/07 20:19:26
+Nothing has been submitted
+Not graded
+Not graded
+Not graded
+NA
+NA
+2024-05-23
+
+5
+PPMM2204SE
+5
+3
+Investigation Reports
+9
+11
+C:\Users\tanyo\OneDrive\Documents\NetBeansProjects\ProjectManagementSystem\src\projectFile\breast-cancer-wisconsin.data
+2024/05/07 20:42:47
+Nothing has been submitted
+Not graded
+Not graded
+Not graded
+NA
+NA
+2024-05-11
+
+6
+UCDF2204SE
+3
+10
+FYP
+5
+7
+C:\Users\tanyo\OneDrive\Documents\NetBeansProjects\ProjectManagementSystem\src\projectFile\FIS E-POSTER PROGRESS.docx
+2024/05/08 20:01:05
+Nothing has been submitted
+Not graded
+B+
+Not graded
+NA
+NA
+2024-05-11
+
+7
+UCDF2204SE
+1
+4
+FYP
+5
+11
+C:\Users\User\OneDrive\Documents\NetBeansProjects\JavaAssignment\src\projectFile\01 - Introduction to Internet & World Wide Web .pdf
+2024/05/18 00:29:26
+Nothing has been submitted
+Not graded
+Not graded
+Not graded
+NA
+NA
+2024-06-02
+
+8
+APDF2204SE
+4
+3
+Internship
+9
+8
+NA
+2024/05/18 00:45:57
+Nothing has been submitted
+Not graded
+Not graded
+Not graded
+NA
+NA
+2024-07-02
+

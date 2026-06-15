@@ -1,0 +1,168 @@
+Neoh Sing Shi
+1
+singshi2003
+abc123
+true
+Admin
+838
+
+Geraldine
+2
+ge123
+haha
+true
+Admin
+303
+
+Alice Tan
+3
+alice456
+password123
+true
+Admin
+4567
+
+Benjamin Lim
+4
+benlim789
+securepass
+true
+Admin
+1357
+
+Cindy Ng
+5
+cindyn123
+qwerty
+true
+Admin
+7890
+
+Daniel Lee
+6
+danlee456
+mypassword
+true
+Admin
+2468
+
+Emily Lim
+7
+emilylim789
+password1234
+true
+Admin
+9876
+
+Fiona Tan
+8
+fionatan123
+fionatan123
+true
+Admin
+3570
+
+George Lim
+9
+georgelim456
+123456
+true
+Admin
+1593
+
+Hannah Ng
+10
+hannahng789
+password
+true
+Admin
+7531
+
+Ian Tan
+11
+iantan123
+ilovecoding
+true
+Admin
+9513
+
+Jessica Lee
+12
+jessicalee456
+letmein
+true
+Admin
+3579
+
+Kevin Lim
+13
+kevinlim789
+qwerty123
+true
+Admin
+1593
+
+Lisa Ng
+14
+lisang123
+password123
+true
+Admin
+7531
+
+Michael Tan
+15
+michaeltan456
+ilovejava
+true
+Admin
+9513
+
+Nancy Lee
+16
+nancylee789
+securepassword
+true
+Admin
+3579
+
+Olivia Lim
+17
+olivialim123
+mypassword123
+true
+Admin
+1593
+
+Peter Tan
+18
+petertan456
+letmecode
+true
+Admin
+7531
+
+Rachel Ng
+19
+rachelng789
+codingisfun
+true
+Admin
+9513
+
+Samuel Lee
+20
+samuelle123
+javaiscool
+true
+Admin
+3579
+
+Diong Lim
+21
+diong123
+diongPass
+true
+Admin
+3111
+

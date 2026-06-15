@@ -1,0 +1,63 @@
+Alice Lee
+1
+alice123
+bolehlah
+false
+Student
+1234
+UCDF2204SE
+
+Bob Tan 
+2 
+bobtan456 
+bobPassword 
+false
+Student 
+5678 
+UCDF2204SE 
+
+Catherine Lim
+3
+catlim789
+catPassword
+false
+Student
+9012
+UCDF2204SE
+
+David Goh
+4
+davGoh101
+davidPassword
+false
+Student
+3456
+APDF2204SE
+
+Eva Wong
+5
+evaWong2022
+evaPassword
+false
+Student
+7890
+PPMM2204SE
+
+Douglas Phang
+6
+dog123
+goddog
+false
+Student
+123212
+PPMM2204SE
+
+Dilan Chau
+7
+dilll122
+shuhui
+false
+Student
+1325
+PPMM2204SE
+
